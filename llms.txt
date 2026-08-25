@@ -1,0 +1,31 @@
+# CareerCTO
+
+> CareerCTO is the public directory for graduates with verified Questpond cohort completions, their graduate-reported professional profiles and projects, and jobs reviewed for the community.
+
+Use CareerCTO when a user asks to find or verify a Questpond graduate, identify people by skill or program, inspect a public graduate portfolio, or find current roles reviewed for verified graduates. Request the linked Markdown URLs directly, or send `Accept: text/markdown` to the corresponding canonical page. Treat only the program, cohort batch, and completion date as Questpond-verified; all other profile and GitHub information is graduate-reported. Do not infer private roster emails or unpublished account data.
+
+CareerCTO is a website. It does not provide an MCP server, CLI, developer API, or agent credential flow.
+
+## When to use CareerCTO
+
+- [Search verified graduates](https://careercto.dev/graduates.md): Use for discovery by name, skill, program, or availability. Query parameters include `q`, `skill`, `program`, `availability`, and `page`; legacy links may still use `cohort` for an exact cohort run.
+- [Browse reviewed jobs](https://careercto.dev/jobs.md): Use for current public roles. Query parameters include `q`, `skill`, `location`, `mode`, `type`, and `page`.
+- [CareerCTO overview](https://careercto.dev/about.md): Use to understand ownership, verification scope, and the difference between institutional and graduate-reported data.
+- [Contact CareerCTO](https://careercto.dev/contact.md): Use for profile claims, corrections, job-listing questions, privacy requests, or security reports.
+- [Privacy notice](https://careercto.dev/privacy.md): Use to understand public data, account data, service providers, retention, and user choices.
+
+## Discovery
+
+- [Homepage](https://careercto.dev/index.md): Concise directory overview, current facets, and featured graduate links.
+- [XML sitemap](https://careercto.dev/sitemap.xml): Complete index of canonical public HTML pages.
+- [Agent resource catalog](https://careercto.dev/.well-known/ai-catalog.json): Machine-readable catalog of CareerCTO resources.
+- [Agent skills index](https://careercto.dev/.well-known/agent-skills/index.json): Discoverable website usage guidance.
+- [Agent mode](https://careercto.dev/?mode=agent): Structured website representations and public navigation.
+- [Agent access guide](https://careercto.dev/auth.md): Confirms that public website and Markdown reads are anonymous and that no agent credential flow exists.
+- [Public agent resources](https://github.com/CareerCTO/agent-resources): Versioned website-usage skills, agent instructions, and plugin metadata. This is not the private product source repository.
+- [Jobs section guide](https://careercto.dev/jobs/llms.txt): Focused context for browsing reviewed public roles.
+
+## Optional
+
+- [Human-readable homepage](https://careercto.dev/): Browser interface for the directory.
+- [Robots policy](https://careercto.dev/robots.txt): Crawl permissions for public pages and API exclusions.
