@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "careercto-agent-resources",
+  "version": "1.0.0",
+  "description": "Website-usage guidance for CareerCTO's public verified-graduate directory.",
+  "homepage": "https://careercto.dev",
+  "repository": "https://github.com/CareerCTO/agent-resources"
+}
